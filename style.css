@@ -725,3 +725,49 @@ body.cv-page {
   text-justify: inter-word;
   hyphens: auto;
 }
+
+
+/* ===== Mobile Fixes ===== */
+@media (max-width: 600px) {
+  /* 1. ナビゲーションを1行に収める（CVだけ2行目に落ちるのを防ぐ） */
+  nav,
+  nav ul,
+  .nav-links {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    gap: 8px;
+    overflow-x: auto;
+    white-space: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  nav a {
+    font-size: 0.85rem;
+    padding: 8px 4px;
+    white-space: nowrap;
+  }
+
+  /* 2. プロフィール写真の回り込みを解除し、中央に配置 */
+  img.profile,
+  .profile-photo,
+  .about img {
+    float: none !important;
+    display: block;
+    margin: 0 auto 20px;
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  /* 3. ハイフン改行と両端揃えを止めて読みやすくする */
+  body,
+  p,
+  li {
+    text-align: left !important;
+    hyphens: none !important;
+    -webkit-hyphens: none !important;
+  }
+}
+
