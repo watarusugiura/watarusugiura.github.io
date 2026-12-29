@@ -771,3 +771,13 @@ body.cv-page {
   }
 }
 
+
+@media (max-width: 600px)
+header nav,
+• nav,
+nav {
+display: flex !important; flex-wrap: nowrap !important; justify-content: space-between !importan align-items: center important;
+gap: 6px !important; overflow-x: auto;
+nav a,
+• nav a s flex: 0 0 auto !important; font-size: 0.78rem !important; padding: 6px 2px !important; white-space: nowrap !important;
+3
